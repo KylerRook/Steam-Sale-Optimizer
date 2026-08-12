@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pandas
+joblib
+scikit-learn== 1.7.0
+requests
+httpx
